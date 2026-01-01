@@ -3,12 +3,16 @@ name = "cli-template"
 version = "0.1.0"
 description = "A baseline for interesting CLI ideas"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.10"
 dependencies = [
     "dspy-ai>=3.0.4",
+    "pydantic>=2.0.0",
     "rich>=14.2.0",
     "typer>=0.21.0",
 ]
 
 [project.scripts]
 vibe = "main:app"
+
+[tool.setuptools]
+py-modules = ["main", "projects"]
