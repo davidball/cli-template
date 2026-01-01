@@ -1,0 +1,64 @@
+[
+  {
+    "name": "Deeplearning.ai Course",
+    "type": "study",
+    "description": "Complete the Deeplearning.ai course modules",
+    "cadence": "weekly",
+    "priority": 1,
+    "status": "active",
+    "notes": "Currently on module 3"
+  },
+  {
+    "name": "Deep Learning Book",
+    "type": "study",
+    "description": "Read through the deep learning textbook",
+    "cadence": "weekly",
+    "priority": 2,
+    "status": "active",
+    "notes": "Paused at chapter 5"
+  },
+  {
+    "name": "Math Academy Daily",
+    "type": "study",
+    "description": "Daily math practice and study",
+    "cadence": "daily",
+    "priority": 1,
+    "status": "active",
+    "notes": "Daily commitment"
+  },
+  {
+    "name": "Chapter Pal Papers",
+    "type": "study",
+    "description": "Read research papers on Chapter Pal",
+    "cadence": "weekly",
+    "priority": 2,
+    "status": "active"
+  },
+  {
+    "name": "Vibe Coding Project 1",
+    "type": "create",
+    "description": "First coding project for the week",
+    "cadence": "weekly",
+    "priority": 1,
+    "status": "active",
+    "notes": "Building a web scraper"
+  },
+  {
+    "name": "Vibe Coding Project 2",
+    "type": "create",
+    "description": "Second coding project for the week",
+    "cadence": "weekly",
+    "priority": 2,
+    "status": "active",
+    "notes": "API integration tool"
+  },
+  {
+    "name": "Vibe Coding Project 3",
+    "type": "create",
+    "description": "Third coding project for the week",
+    "cadence": "weekly",
+    "priority": 2,
+    "status": "active",
+    "notes": "Data visualization dashboard"
+  }
+]
