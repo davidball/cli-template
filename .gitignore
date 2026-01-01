@@ -2,3 +2,7 @@ node_modules
 .DS_Store
 dist
 .env
+__pycache__/
+*.egg-info/
+*.pyc
+.vibe_projects.json
