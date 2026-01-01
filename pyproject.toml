@@ -1,0 +1,14 @@
+[project]
+name = "cli-template"
+version = "0.1.0"
+description = "A baseline for interesting CLI ideas"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dspy-ai>=3.0.4",
+    "rich>=14.2.0",
+    "typer>=0.21.0",
+]
+
+[project.scripts]
+vibe = "main:app"
